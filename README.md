@@ -171,3 +171,16 @@ B.Tech – Computer Science and Engineering
 ## License
 
 This project is developed as part of a software development practical assessment.
+
+
+## output
+
+### JobTrack Dashboard
+![Dashboard 1](screenshots/dashboard1.png.png)
+
+![Dashboard 2](screenshots/dashboard2.png.png)
+
+![Dashboard 3](screenshots/dashboard3.png.png)
+
+### Add Application Form
+![Application Form](screenshots/application.png.png)
